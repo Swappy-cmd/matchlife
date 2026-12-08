@@ -2,6 +2,11 @@
 
 MatchLife is a synthetic educational demonstration of one-to-one donor–recipient matching as maximum bipartite matching. It is not a clinical decision tool.
 
+![MatchLife dashboard: greedy vs maximum matching](docs/dashboard.png)
+
+![Matched pairs: greedy vs max-flow](results/matching.png)
+
+
 ## Run
 
 ```sh
