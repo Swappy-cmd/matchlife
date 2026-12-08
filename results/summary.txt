@@ -1,0 +1,9 @@
+Synthetic only; uplift is the mean of per-seed relative gains.
+n=20 (10 seeds): greedy=16.5, maximum=17.5, uplift=5.92%
+n=50 (10 seeds): greedy=42.9, maximum=45.3, uplift=5.69%
+n=100 (10 seeds): greedy=88.7, maximum=92.6, uplift=4.34%
+n=200 (10 seeds): greedy=186.3, maximum=190.3, uplift=2.13%
+n=350 (5 seeds): greedy=331.8, maximum=336.2, uplift=1.33%
+n=500 (5 seeds): greedy=474.8, maximum=484.6, uplift=2.06%
+
+All timings are single-run Python wall times; interpret cautiously.
